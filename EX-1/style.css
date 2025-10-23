@@ -1,0 +1,57 @@
+body {
+    background: grey;
+    font-family: sans-serif;
+}
+.div1{
+    margin: 30px 100px 30px 100px;
+    width: 450px;
+    padding: 20px 0;
+    background-color: white;
+    border-radius: 10px;
+    text-align: left;
+    padding-left: 20px;
+}
+.div1 button{
+    border-radius: 50px;
+    background-color: green;
+    height: 30px;
+    border: none;
+
+}
+
+.div2{
+    margin: 30px 100px 30px 100px;
+    width: 450px;
+    padding: 20px 0;
+    background-color: white;
+    border-radius: 10px;
+    text-align: left;
+    padding-left: 20px;
+}
+.div2 button{
+    border-radius: 50px;
+    background-color: rgb(255, 153, 0);
+    height: 30px;
+    border: none;
+}
+.div3{
+    margin: 30px 100px 30px 100px;
+    width: 450px;
+    padding: 20px 0;
+    background-color: white;
+    border-radius: 10px;
+    text-align: left;
+    padding-left: 20px;
+}
+.div3 button{
+    border-radius: 50px;
+    background-color:purple;
+    height: 30px;
+    border: none;
+    
+}
+button:hover{
+    cursor: pointer;
+    transform: translateY(-5px);
+    transition: all 0.3 ease;
+}
